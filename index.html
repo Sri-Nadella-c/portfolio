@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sri Nadella · Robotics Engineer</title>
+  <meta name="description" content="Sri Nadella, robotics and automation engineer in Berlin. M.Eng. SRH Berlin. ROS 2, DDS middleware, PLC programming, sensors and embedded systems.">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply saved theme before the page paints, so there is no flash
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t) document.documentElement.setAttribute("data-theme", t);
+    })();
+  </script>
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#top" class="brand">Sri Nadella</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-btn" aria-label="Switch dark mode">
+            <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== HERO ===== -->
+    <section class="hero container">
+      <img src="photo.jpg" alt="Portrait of Sri Nadella" class="avatar" width="112" height="112">
+      <p class="eyebrow">Berlin, Germany · Available immediately</p>
+      <h1>Hi, I'm Sri.<br>I build robots that sense, decide and move.</h1>
+      <p class="lead">
+        Robotics engineer, open to mechatronics and R&amp;D roles. I work across the whole
+        system: sensors and electronics, Raspberry Pi and microcontroller code, PLCs, and
+        the ROS 2 communication layer that ties robots together.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View projects</a>
+        <a href="cv.pdf" class="btn btn-ghost" download="CV_Sri_Nadella.pdf">Download CV</a>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section container">
+      <h2>About</h2>
+      <div class="about-grid">
+        <div>
+          <p>
+            I'm a graduate engineer with an M.Eng. from SRH Berlin (Industry 4.0 and automation,
+            September 2026) and a B.Tech in Electronics and Communication Engineering. My thesis
+            work benchmarked DDS middleware latency for multi-robot real-time systems, the
+            communication layer ROS 2 runs on, and estimated blood pressure from PPG and ECG
+            signals with Bayesian calibration.
+          </p>
+          <p>
+            I like building complete physical systems. During my internship I took over an
+            automated plastic sorter with no handover and rebuilt it from scratch, from the
+            electronics up to a working ROS 2 simulation. I'm now looking for robotics engineering
+            roles, and I'm also open to mechatronics and research and development positions
+            anywhere in Germany.
+          </p>
+        </div>
+        <ul class="facts">
+          <li><span>Location</span>Berlin, open to relocating anywhere in Germany</li>
+          <li><span>Education</span>M.Eng., SRH Berlin (2026)<br>B.Tech, Electronics &amp; Communication Eng.</li>
+          <li><span>Languages</span>English (fluent), German (A2, B1 expected March 2027)</li>
+          <li><span>Certification</span>Siemens SMSCP</li>
+          <li><span>Available</span>Immediately</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section container">
+      <h2>Projects</h2>
+      <div class="cards">
+
+        <article class="card card-wide">
+          <p class="card-tag">Internship project · Robotics / Automation</p>
+          <h3>Automated plastic sorter</h3>
+          <p>
+            A conveyor machine that identifies PET, HDPE, PVC, LDPE and PP by their reflected
+            light spectrum and pushes each item into the right bin. I took it over mid-project
+            with no handover and rebuilt it from scratch: all electronics hardware, Raspberry Pi
+            code, display and control connections, and a ROS 2 simulation that runs without errors.
+            I also redesigned the CAD to DFMA rules, bringing the pilot from about 1.9 m down to
+            about 1045 mm tall around the same conveyor. Estimated sorting accuracy is about 92%
+            (from simulation and design, not yet measured on hardware).
+          </p>
+          <ul class="tags"><li>ROS 2</li><li>Raspberry Pi</li><li>Spectral sensing</li><li>Electronics design</li><li>CAD / DFMA</li></ul>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">M.Eng. thesis · R&amp;D</p>
+          <h3>DDS latency for multi-robot systems</h3>
+          <p>
+            Benchmarked DDS middleware latency for multi-robot real-time communication, the layer
+            ROS 2 runs on, to see how messages between robot components behave under real-time
+            demands.
+          </p>
+          <ul class="tags"><li>ROS 2</li><li>DDS</li><li>Real-time systems</li><li>Benchmarking</li></ul>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">Robotics / Wireless control</p>
+          <h3>Wireless gesture-controlled robot</h3>
+          <p>
+            A two-node system that drives a robot with hand movements. A wearable accelerometer
+            unit encodes tilt into commands, sends them over RF, and the robot decodes them to
+            control its motors in real time.
+          </p>
+          <ul class="tags"><li>C</li><li>8051</li><li>Accelerometer</li><li>RF (HT12E/D)</li></ul>
+          <a class="card-link" href="https://github.com/Sri-Nadella-c/gesture-controlled-robot" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">Robotics / Embedded</p>
+          <h3>Ultrasonic speed control and collision avoidance</h3>
+          <p>
+            A vehicle-safety prototype on an AT89C51 microcontroller. An ultrasonic sensor
+            measures distance, PWM firmware slows the motors as obstacles get closer, and the
+            vehicle stops and warns on an LCD and buzzer when too close.
+          </p>
+          <ul class="tags"><li>Embedded C</li><li>8051</li><li>PWM</li><li>Keil µVision</li></ul>
+          <a class="card-link" href="https://github.com/Sri-Nadella-c/Robot-speed-control" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">Robotics / IoT</p>
+          <h3>Raspberry Pi remote control app</h3>
+          <p>
+            An Android app and Raspberry Pi service that find devices on the local network
+            with a multi-threaded scanner, connect over Wi-Fi and run system commands remotely,
+            built to be extended with sensors and relays.
+          </p>
+          <ul class="tags"><li>Python</li><li>Raspberry Pi</li><li>Android</li><li>Networking</li></ul>
+          <a class="card-link" href="https://github.com/Sri-Nadella-c/raspberry-pi-remote-control" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="card">
+          <p class="card-tag">M.Eng. thesis · Biosignals</p>
+          <h3>Cuffless blood pressure estimation</h3>
+          <p>
+            A one-command Python pipeline that extracts beat-by-beat features from PPG and ECG
+            signals, trains five models for systolic and diastolic pressure, and tests per-person
+            Bayesian calibration against AAMI accuracy limits.
+          </p>
+          <ul class="tags"><li>Python</li><li>scikit-learn</li><li>Signal processing</li><li>Bayesian methods</li></ul>
+          <a class="card-link" href="https://github.com/Sri-Nadella-c/Cuffless-Bp-monitoring" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section container">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Robotics</h3>
+          <ul class="tags"><li>ROS 2 Humble (learning)</li><li>SLAM Toolbox</li><li>Nav2</li><li>DDS middleware</li><li>LiDAR mapping</li><li>Motor control (PWM)</li></ul>
+        </div>
+        <div>
+          <h3>Automation and hardware</h3>
+          <ul class="tags"><li>Siemens TIA Portal (PLC)</li><li>Electronics hardware design</li><li>Raspberry Pi</li><li>8051 / AT89C51</li><li>Sensors: spectral, LiDAR, PPG/ECG</li><li>CAD with DFMA</li></ul>
+        </div>
+        <div>
+          <h3>Programming</h3>
+          <ul class="tags"><li>Python</li><li>Embedded C</li><li>C</li></ul>
+        </div>
+        <div>
+          <h3>Data and tools</h3>
+          <ul class="tags"><li>Signal processing</li><li>Bayesian calibration</li><li>scikit-learn</li><li>Ubuntu 22.04 / Linux</li><li>Git and GitHub</li><li>Keil µVision</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section container contact">
+      <h2>Contact</h2>
+      <p class="lead">I'm open to robotics, mechatronics and R&amp;D roles in Germany. The fastest way to reach me is by email.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:sonychaitanya527@gmail.com">sonychaitanya527@gmail.com</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/sony-nadella-a8574b193/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Sri-Nadella-c" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer container">
+    <p>© <span id="year">2026</span> Sri Nadella</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
