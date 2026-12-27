@@ -1,5 +1,2 @@
-# Sri Nadella · Portfolio
-
-Personal portfolio website: https://sri-nadella-c.github.io
-
-Plain HTML, CSS and a little JavaScript, no build step. Edit `index.html` to change the text.
+# Engineering portfolio
+Static GitHub Pages site. Upload all files to repository root. No build step. Replace cv.pdf only with a public-safe CV. Project repository URLs are configured in script.js.
